@@ -1,0 +1,217 @@
+/* Identidad visual y estilos generales */
+:root {
+  --verde: #236747;
+  --oscuro: #183f2c;
+  --fondo: #f5f7f3;
+  --borde: #dce5dc;
+}
+* {
+  box-sizing: border-box;
+}
+html {
+  scroll-behavior: smooth;
+}
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: var(--fondo);
+  color: #263b30;
+  line-height: 1.6;
+}
+.cabecera {
+  background: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px;
+  padding: 18px max(5%, calc((100% - 1200px) / 2));
+  border-bottom: 1px solid var(--borde);
+}
+a {
+  color: var(--verde);
+  text-decoration: none;
+}
+a:hover {
+  text-decoration: underline;
+}
+.marca {
+  font-size: 24px;
+  font-weight: bold;
+  white-space: nowrap;
+}
+.marca span {
+  color: #52775b;
+}
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  font-size: 15px;
+}
+main {
+  max-width: 1200px;
+  margin: auto;
+  padding: 24px;
+}
+section {
+  margin-bottom: 42px;
+  scroll-margin-top: 20px;
+}
+h1,
+h2,
+h3 {
+  line-height: 1.2;
+  color: var(--oscuro);
+}
+h1 {
+  font-size: clamp(36px, 6vw, 64px);
+  margin: 12px 0;
+}
+h2 {
+  font-size: 28px;
+  margin: 8px 0;
+}
+.portada {
+  background: #e0eddf;
+  border-radius: 24px;
+  padding: clamp(24px, 6vw, 72px);
+}
+.portada p {
+  max-width: 560px;
+}
+.etiqueta {
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 1.5px;
+  color: var(--verde);
+}
+.boton {
+  display: inline-block;
+  background: var(--verde);
+  color: white;
+  padding: 12px 22px;
+  border-radius: 8px;
+  font-weight: bold;
+}
+label {
+  display: block;
+  font-weight: bold;
+}
+input {
+  width: 100%;
+  max-width: 480px;
+  padding: 13px;
+  font: inherit;
+  border: 1px solid #849b89;
+  border-radius: 8px;
+  background: white;
+}
+/* Tarjetas generadas desde JavaScript */
+.catalogo {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 290px), 1fr));
+  gap: 18px;
+}
+.tarjeta {
+  background: white;
+  border: 1px solid var(--borde);
+  border-radius: 16px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  overflow-wrap: anywhere;
+}
+.tarjeta h3 {
+  margin: 6px 0;
+  font-size: 20px;
+}
+.tarjeta p {
+  margin: 5px 0;
+}
+.marca-producto,
+.formato,
+.base-nutricional {
+  font-size: 13px;
+  color: #52665a;
+}
+.precio {
+  font-size: 25px;
+  font-weight: bold;
+  color: var(--verde);
+}
+.macros {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  margin: 10px 0;
+}
+.macro {
+  background: var(--fondo);
+  border-radius: 8px;
+  padding: 8px;
+  font-size: 13px;
+}
+.macro strong {
+  display: block;
+  font-size: 17px;
+}
+details {
+  margin-top: auto;
+  padding-top: 12px;
+  font-size: 14px;
+}
+summary {
+  cursor: pointer;
+  color: var(--verde);
+  font-weight: bold;
+}
+.pendiente {
+  background: white;
+  border: 1px solid var(--borde);
+  border-radius: 16px;
+  padding: 24px;
+}
+.semana,
+.resumen {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+  gap: 8px;
+}
+.semana div,
+.resumen div {
+  background: var(--fondo);
+  padding: 14px 8px;
+  text-align: center;
+  border-radius: 8px;
+}
+.resumen strong {
+  display: block;
+  font-size: 24px;
+}
+footer {
+  background: var(--oscuro);
+  color: white;
+  text-align: center;
+  padding: 24px;
+  font-size: 14px;
+}
+:focus-visible {
+  outline: 3px solid #b66b19;
+  outline-offset: 3px;
+}
+/* Adaptación a pantallas pequeñas */
+@media (max-width: 600px) {
+  main {
+    padding: 16px;
+  }
+  nav {
+    gap: 10px 16px;
+  }
+  .cabecera {
+    padding: 16px;
+  }
+  .pendiente {
+    padding: 16px;
+  }
+}

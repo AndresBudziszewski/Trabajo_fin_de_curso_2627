@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lazy-Fit Recipes</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <header class="cabecera">
+        <a class="marca" href="#inicio">Lazy-Fit <span>Recipes</span></a>
+        <nav aria-label="Navegación principal">
+            <a href="#inicio">Inicio</a><a href="#recetas">Recetas</a>
+            <a href="#productos">Productos</a><a href="#plan">Mi planificación</a>
+            <a href="#compra">Mi compra</a>
+        </nav>
+    </header>
+    <main>
+        <section id="inicio" class="portada">
+            <p class="etiqueta">PLANIFICA · CALCULA · COMPRA</p>
+            <h1>Tu alimentación,<br> más sencilla.</h1>
+            <p>Descubre productos, organiza tus menús fitness y prepara tu compra semanal.</p>
+            <a class="boton" href="#productos">Explorar productos</a>
+        </section>
+        <section id="productos">
+            <p class="etiqueta">CATÁLOGO NUTRICIONAL</p>
+            <h2>Descubre nuestros productos</h2>
+            <p>Consulta los valores nutricionales y los formatos comerciales del catálogo de Mercadona.</p>
+            <label for="buscador">Buscar por nombre</label>
+            <input type="search" id="buscador" placeholder="Ej. gazpacho, huevos..." disabled>
+            <p id="estado" role="status">Cargando productos...</p>
+            <div id="catalogo" class="catalogo"></div>
+        </section>
+        <section id="recetas" class="pendiente">
+            <p class="etiqueta">PRÓXIMAMENTE</p><h2>Recetas fitness</h2>
+            <p>En esta sección se incorporarán los menús, sus ingredientes y sus valores nutricionales por ración.</p>
+        </section>
+        <section id="plan" class="pendiente">
+            <p class="etiqueta">PRÓXIMAMENTE</p><h2>Mi planificación semanal</h2>
+            <div class="semana">
+                <div>Lunes</div><div>Martes</div><div>Miércoles</div><div>Jueves</div><div>Viernes</div><div>Sábado</div><div>Domingo</div>
+            </div>
+            <p>La selección de menús y raciones se incorporará en una próxima iteración.</p>
+        </section>
+        <section id="compra" class="pendiente">
+            <p class="etiqueta">PRÓXIMAMENTE</p><h2>Mi lista de la compra</h2>
+            <div class="resumen"><div>Envases necesarios <strong>—</strong></div><div>Sobrante estimado <strong>—</strong></div><div>Coste total <strong>—</strong></div></div>
+            <p>Pendiente de integración con el algoritmo de optimización de Spring Boot.</p>
+        </section>
+    </main>
+    <footer>Lazy-Fit Recipes · Proyecto académico DAM · Versión 0.1</footer>
+</body>
+</html>
