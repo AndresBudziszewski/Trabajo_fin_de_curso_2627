@@ -1,0 +1,1069 @@
+[
+{
+  "nombre": "Fideos orientales Yakisoba sabor soja",
+  "marca": "Hacendado",
+  "precio_eur": 0.90,
+  "formato": {
+    "tipo_envase": "paquete",
+    "cantidad_neta": 90,
+    "peso_escurrido": null,
+    "unidad_medida": "g",
+    "unidades_envase": 1,
+    "tipo_unidad": "paquete",
+    "peso_por_unidad": 90
+  },
+  "nutricion_por_100": {
+    "kcal": 430,
+    "proteinas": 9.3,
+    "grasas": 17.9,
+    "grasas_saturadas": 8.8,
+    "hidratos": 55.0,
+    "azucares": 6.2,
+    "fibra": 0,
+    "sal": 2.8,
+    "otros": {
+      "energia_kj": 1803
+    }
+  },
+  "etiquetado": {
+    "ingredientes_texto": "Fideos 83,0% [harina de trigo, aceite de palma, sal, correctores de acidez (carbonatos de sodio, carbonatos de potasio), estabilizante (trifosfatos), espesante (goma guar), antioxidante (extracto rico en tocoferoles)], Sazonador líquido 16,1% [azúcar, agua, aceite de colza, salsa de soja (agua, habas de soja, sal, trigo) 8,8% en el sazonador líquido, potenciadores del sabor (glutamato de monosodio, 5'-ribonucleótidos de disodio), colorante (caramelo amónico), dextrosa, melaza, vinagre, sal, especias, proteína de maíz hidrolizada, tomate en polvo, almidón modificado, corrector de acidez (ácido cítrico), aromas], puerro deshidratado.",
+    "aditivos": [
+      {
+        "codigo": "E-500",
+        "nombre": "Carbonatos de sodio",
+        "funcion": "Corrector de acidez"
+      },
+      {
+        "codigo": "E-501",
+        "nombre": "Carbonatos de potasio",
+        "funcion": "Corrector de acidez"
+      },
+      {
+        "codigo": "E-451",
+        "nombre": "Trifosfatos",
+        "funcion": "Estabilizante"
+      },
+      {
+        "codigo": "E-412",
+        "nombre": "Goma guar",
+        "funcion": "Espesante"
+      },
+      {
+        "codigo": "E-306",
+        "nombre": "Extracto rico en tocoferoles",
+        "funcion": "Antioxidante"
+      },
+      {
+        "codigo": "E-621",
+        "nombre": "Glutamato de monosodio",
+        "funcion": "Potenciador del sabor"
+      },
+      {
+        "codigo": "E-635",
+        "nombre": "5'-ribonucleótidos de disodio",
+        "funcion": "Potenciador del sabor"
+      },
+      {
+        "codigo": "E-150c",
+        "nombre": "Caramelo amónico",
+        "funcion": "Colorante"
+      },
+      {
+        "codigo": "E-330",
+        "nombre": "Ácido cítrico",
+        "funcion": "Corrector de acidez"
+      }
+    ],
+    "contiene_gluten": true,
+    "contiene_lactosa": true,
+      "alergenos": [
+      "gluten (trigo)",
+      "soja"
+    ],
+    "trazas": [
+      "apio",
+      "crustáceos",
+      "pescado",
+      "leche",
+      "moluscos",
+      "mostaza",
+      "sésamo"
+    ]
+  }
+},
+
+{
+  "nombre": "Gazpacho tradicional",
+  "marca": "Hacendado",
+  "precio_eur": 2.15,
+  "formato": {
+    "tipo_envase": "pack",
+    "cantidad_neta": 990,
+    "peso_escurrido": null,
+    "unidad_medida": "ml",
+    "unidades_envase": 3,
+    "tipo_unidad": "mini brik",
+    "peso_por_unidad": 330
+  },
+  "nutricion_por_100": {
+    "kcal": 40,
+    "proteinas": 0.9,
+    "grasas": 2.6,
+    "grasas_saturadas": 0.4,
+    "hidratos": 3.4,
+    "azucares": 3.3,
+    "fibra": 1.1,
+    "sal": 0.8,
+    "otros": {
+      "energia_kj": 167
+    }
+  },
+  "etiquetado": {
+    "ingredientes_texto": "Hortalizas frescas 92% (tomate, pimiento y pepino), agua, aceite de oliva virgen extra (2,2%), vinagre de vino, sal y ajo.",
+    "aditivos": [],
+    "contiene_gluten": false,
+    "contiene_lactosa": false,
+      "alergenos": [],
+    "trazas": []
+  }
+},
+
+
+{
+  "nombre": "Hamburguesa de vaca madurada",
+  "marca": null,
+  "precio_eur": 2.90,
+  "formato": {
+    "tipo_envase": "paquete",
+    "cantidad_neta": 180,
+    "peso_escurrido": null,
+    "unidad_medida": "g",
+    "unidades_envase": 1,
+    "tipo_unidad": "hamburguesa",
+    "peso_por_unidad": 180
+  },
+  "nutricion_por_100": {
+    "kcal": 250,
+    "proteinas": 17.0,
+    "grasas": 20.0,
+    "grasas_saturadas": 8.8,
+    "hidratos": 0.5,
+    "azucares": 0.5,
+    "fibra": 0,
+    "sal": 1.1,
+    "otros": {
+      "energia_kj": 1038
+    }
+  },
+  "etiquetado": {
+    "ingredientes_texto": "Carne de vaca (98,5%), sal, antioxidantes (E-301 y E-331), aroma, especias y extractos vegetales.",
+    "aditivos": [
+      {
+        "codigo": "E-301",
+        "nombre": "Ascorbato sódico",
+        "funcion": "Antioxidante"
+      },
+      {
+        "codigo": "E-331",
+        "nombre": "Citratos de sodio",
+        "funcion": "Antioxidante"
+      }
+    ],
+    "contiene_gluten": false,
+    "contiene_lactosa": false,
+      "alergenos": [],
+    "trazas": []
+  }
+},
+
+{
+  "nombre": "Huevos cocidos",
+  "marca": "Hacendado",
+  "precio_eur": 2.20,
+  "formato": {
+    "tipo_envase": "paquete",
+    "cantidad_neta": 300,
+    "peso_escurrido": null,
+    "unidad_medida": "g",
+    "unidades_envase": 6,
+    "tipo_unidad": "huevo",
+    "peso_por_unidad": 50
+  },
+  "nutricion_por_100": {
+    "kcal": 121,
+    "proteinas": 13.0,
+    "grasas": 7.7,
+    "grasas_saturadas": 2.7,
+    "hidratos": 0.5,
+    "azucares": 0.5,
+    "fibra": 0,
+    "sal": 0.34,
+    "otros": {
+      "energia_kj": 503
+    }
+  },
+  "etiquetado": {
+    "ingredientes_texto": "Huevo cocido de gallina, agente de recubrimiento de cáscara E-904.",
+    "aditivos": [
+      {
+        "codigo": "E-904",
+        "nombre": "Goma laca",
+        "funcion": "Agente de recubrimiento"
+      }
+    ],
+    "contiene_gluten": false,
+    "contiene_lactosa": false,
+      "alergenos": [
+      "huevo"
+    ],
+    "trazas": []
+  }
+},
+
+{
+  "nombre": "Jamón serrano lonchas extrafinas",
+  "marca": "Incarlopsa",
+  "precio_eur": 2.45,
+  "formato": {
+    "tipo_envase": "paquete",
+    "cantidad_neta": 120,
+    "peso_escurrido": null,
+    "unidad_medida": "g",
+    "unidades_envase": 10,
+    "tipo_unidad": "loncha",
+    "peso_por_unidad": 12
+  },
+  "nutricion_por_100": {
+    "kcal": 247.8,
+    "proteinas": 33.5,
+    "grasas": 12.2,
+    "grasas_saturadas": 4.6,
+    "hidratos": 1.0,
+    "azucares": 0.5,
+    "fibra": 0,
+    "sal": 3.6,
+    "otros": {
+      "energia_kj": 1037.9
+    }
+  },
+  "etiquetado": {
+    "ingredientes_texto": "Jamón de cerdo, sal y conservadores (E-252, E-250).",
+    "aditivos": [
+      {
+        "codigo": "E-252",
+        "nombre": "Nitrato potásico",
+        "funcion": "Conservador"
+      },
+      {
+        "codigo": "E-250",
+        "nombre": "Nitrito sódico",
+        "funcion": "Conservador"
+      }
+    ],
+    "contiene_gluten": false,
+    "contiene_lactosa": false,
+    "alergenos": [],
+    "trazas": []
+  }
+},
+
+{
+  "nombre": "Pan de molde blanco sin corteza",
+  "marca": "Hacendado",
+  "precio_eur": 1.05,
+  "formato": {
+    "tipo_envase": "paquete",
+    "cantidad_neta": 450,
+    "peso_escurrido": null,
+    "unidad_medida": "g",
+    "unidades_envase": 16,
+    "tipo_unidad": "rebanada",
+    "peso_por_unidad": 28
+  },
+  "nutricion_por_100": {
+    "kcal": 229,
+    "proteinas": 8.6,
+    "grasas": 2.9,
+    "grasas_saturadas": 0.7,
+    "hidratos": 41.0,
+    "azucares": 1.8,
+    "fibra": 3.2,
+    "sal": 0.94,
+    "otros": {
+      "energia_kj": 970
+    }
+  },
+  "etiquetado": {
+    "ingredientes_texto": "Harina de trigo, agua, levadura, aceite refinado de girasol, masa madre inactiva de trigo, sal, gluten de trigo, conservadores (E-200, E-282), aroma natural, corrector de acidez (E-270), emulgente (E-471), agente de tratamiento de la harina (E-300), acidulante (E-330).",
+    "aditivos": [
+      {
+        "codigo": "E-200",
+        "nombre": "Ácido sórbico",
+        "funcion": "Conservador"
+      },
+      {
+        "codigo": "E-282",
+        "nombre": "Propionato cálcico",
+        "funcion": "Conservador"
+      },
+      {
+        "codigo": "E-270",
+        "nombre": "Ácido láctico",
+        "funcion": "Corrector de acidez"
+      },
+      {
+        "codigo": "E-471",
+        "nombre": "Monoglicéridos y diglicéridos de ácidos grasos",
+        "funcion": "Emulgente"
+      },
+      {
+        "codigo": "E-300",
+        "nombre": "Ácido ascórbico",
+        "funcion": "Agente de tratamiento de la harina"
+      },
+      {
+        "codigo": "E-330",
+        "nombre": "Ácido cítrico",
+        "funcion": "Acidulante"
+      }
+    ],
+    "contiene_gluten": true,
+    "contiene_lactosa": false,
+    "alergenos": [
+      "gluten (trigo)"
+    ],
+    "trazas": [
+      "sésamo",
+      "soja",
+      "mostaza"
+    ]
+  }
+},
+
+{
+  "nombre": "Pan de burger Brioche",
+  "marca": "Hacendado",
+  "precio_eur": 1.10,
+  "formato": {
+    "tipo_envase": "paquete",
+    "cantidad_neta": 150,
+    "peso_escurrido": null,
+    "unidad_medida": "g",
+    "unidades_envase": 2,
+    "tipo_unidad": "panecillo",
+    "peso_por_unidad": 75
+  },
+  "nutricion_por_100": {
+    "kcal": 340,
+    "proteinas": 11.0,
+    "grasas": 12.0,
+    "grasas_saturadas": 2.2,
+    "hidratos": 46.0,
+    "azucares": 11.0,
+    "fibra": 2.0,
+    "sal": 0.86,
+    "otros": {
+      "energia_kj": 1429
+    }
+  },
+  "etiquetado": {
+    "ingredientes_texto": "Harina de trigo, huevo, azúcar, masa madre de trigo, levadura, aceite de girasol, mantequilla (2,4%) (leche), gluten de trigo, sal, dextrosa, leche en polvo, conservadores: E-282, E-202 y E-200, emulgente: E-471, proteína de guisante, colorante: carotenos, dextrosa, estabilizante: goma guar y aroma.",
+    "aditivos": [
+      {
+        "codigo": "E-282",
+        "nombre": "Propionato cálcico",
+        "funcion": "Conservador"
+      },
+      {
+        "codigo": "E-202",
+        "nombre": "Sorbato potásico",
+        "funcion": "Conservador"
+      },
+      {
+        "codigo": "E-200",
+        "nombre": "Ácido sórbico",
+        "funcion": "Conservador"
+      },
+      {
+        "codigo": "E-471",
+        "nombre": "Monoglicéridos y diglicéridos de ácidos grasos",
+        "funcion": "Emulgente"
+      },
+      {
+        "codigo": "E-160a",
+        "nombre": "Carotenos",
+        "funcion": "Colorante"
+      },
+      {
+        "codigo": "E-412",
+        "nombre": "Goma guar",
+        "funcion": "Estabilizante"
+      }
+    ],
+    "contiene_gluten": true,
+    "contiene_lactosa": true,
+    "alergenos": [
+      "gluten (trigo)",
+      "huevo",
+      "leche"
+    ],
+    "trazas": [
+      "soja",
+      "mostaza",
+      "sésamo"
+    ]
+  }
+},
+
+{
+  "nombre": "Patatas fritas horno y air fryer ultracongeladas",
+  "marca": "Hacendado",
+  "precio_eur": 1.80,
+  "formato": {
+    "tipo_envase": "paquete",
+    "cantidad_neta": 750,
+    "peso_escurrido": null,
+    "unidad_medida": "g",
+    "unidades_envase": null,
+    "tipo_unidad": null,
+    "peso_por_unidad": null
+  },
+  "nutricion_por_100": {
+    "kcal": 151,
+    "proteinas": 2.3,
+    "grasas": 5.8,
+    "grasas_saturadas": 0.7,
+    "hidratos": 23.0,
+    "azucares": 0.9,
+    "fibra": 2.8,
+    "sal": 0.30,
+    "otros": {
+      "energia_kj": 636
+    }
+  },
+  "etiquetado": {
+    "ingredientes_texto": "Patatas (85%), rebozado (9%) [harina de maíz, harina de arroz, almidón de patata, sal, proteína de patata, dextrosa], aceites vegetales (girasol y nabina en proporciones variables).",
+    "aditivos": [],
+    "contiene_gluten": false,
+    "contiene_lactosa": false,
+    "alergenos": [],
+    "trazas": []
+  }
+},
+
+{
+  "nombre": "Filetes solomillos de pollo marinados empanados sin gluten",
+  "marca": null,
+  "precio_eur": 4.84,
+  "formato": {
+    "tipo_envase": "bandeja",
+    "cantidad_neta": 550,
+    "peso_escurrido": null,
+    "unidad_medida": "g",
+    "unidades_envase": 6,
+    "tipo_unidad": "filete",
+    "peso_por_unidad": 91.7
+  },
+  "nutricion_por_100": {
+    "kcal": 172,
+    "proteinas": 17.0,
+    "grasas": 6.3,
+    "grasas_saturadas": 0.9,
+    "hidratos": 11.7,
+    "azucares": 0.6,
+    "fibra": 0,
+    "sal": 1.5,
+    "otros": {
+      "energia_kj": 723
+    }
+  },
+  "etiquetado": {
+    "ingredientes_texto": "Solomillos de pollo marinados (75%): solomillos de pollo 69%, agua, conservadores (E-326 y E-262), sal, antioxidantes (E-331 y E-301), fibras vegetales, dextrosa. Cobertura (25%): Rebozado (Harina de arroz, aceite refinado de girasol, sal, emulgente (E-471), colorante caramelo natural y especias) y encolante (agua, almidón, proteína vegetal, ajo, sal, fibra vegetal, estabilizante (E-451), espesante (E-412), conservador (E-200)).",
+    "aditivos": [
+      {
+        "codigo": "E-326",
+        "nombre": "Lactato potásico",
+        "funcion": "Conservador"
+      },
+      {
+        "codigo": "E-262",
+        "nombre": "Acetatos de sodio",
+        "funcion": "Conservador"
+      },
+      {
+        "codigo": "E-331",
+        "nombre": "Citratos de sodio",
+        "funcion": "Antioxidante"
+      },
+      {
+        "codigo": "E-301",
+        "nombre": "Ascorbato sódico",
+        "funcion": "Antioxidante"
+      },
+      {
+        "codigo": "E-471",
+        "nombre": "Monoglicéridos y diglicéridos de ácidos grasos",
+        "funcion": "Emulgente"
+      },
+      {
+        "codigo": "E-150a",
+        "nombre": "Caramelo natural",
+        "funcion": "Colorante"
+      },
+      {
+        "codigo": "E-451",
+        "nombre": "Trifosfatos",
+        "funcion": "Estabilizante"
+      },
+      {
+        "codigo": "E-412",
+        "nombre": "Goma guar",
+        "funcion": "Espesante"
+      },
+      {
+        "codigo": "E-200",
+        "nombre": "Ácido sórbico",
+        "funcion": "Conservador"
+      }
+    ],
+    "contiene_gluten": false,
+    "contiene_lactosa": false,
+    "alergenos": [],
+    "trazas": []
+  }
+},
+
+{
+  "nombre": "Queso lonchas cremoso light de vaca",
+  "marca": "Hacendado",
+  "precio_eur": 2.90,
+  "formato": {
+    "tipo_envase": "paquete",
+    "cantidad_neta": 300,
+    "peso_escurrido": null,
+    "unidad_medida": "g",
+    "unidades_envase": 12,
+    "tipo_unidad": "loncha",
+    "peso_por_unidad": 25
+  },
+  "nutricion_por_100": {
+    "kcal": 267,
+    "proteinas": 27.0,
+    "grasas": 17.0,
+    "grasas_saturadas": 12.0,
+    "hidratos": 1.5,
+    "azucares": 0.5,
+    "fibra": 0,
+    "sal": 1.6,
+    "otros": {
+      "energia_kj": 1115,
+      "calcio_mg": 822
+    }
+  },
+  "etiquetado": {
+    "ingredientes_texto": "Leche pasteurizada de vaca, sal, cuajo no animal y fermentos lácticos.",
+    "aditivos": [],
+    "contiene_gluten": false,
+    "contiene_lactosa": true,
+    "alergenos": [
+      "leche"
+    ],
+    "trazas": []
+  }
+},
+
+{
+  "nombre": "Piadinas",
+  "marca": "Hacendado",
+  "precio_eur": 2.20,
+  "formato": {
+    "tipo_envase": "paquete",
+    "cantidad_neta": 400,
+    "peso_escurrido": null,
+    "unidad_medida": "g",
+    "unidades_envase": 4,
+    "tipo_unidad": "piadina",
+    "peso_por_unidad": 100
+  },
+  "nutricion_por_100": {
+    "kcal": 323,
+    "proteinas": 8.1,
+    "grasas": 11.0,
+    "grasas_saturadas": 2.9,
+    "hidratos": 46.0,
+    "azucares": 3.4,
+    "fibra": 4.0,
+    "sal": 1.4,
+    "otros": {
+      "energia_kj": 1359
+    }
+  },
+  "etiquetado": {
+    "ingredientes_texto": "Harina de trigo (67%), agua, aceite de oliva virgen extra (9%), dextrosa, emulgente (E 471), sal, corrector de acidez (E 296), conservadores (E 202, E 282), gasificante (E 500ii), levadura desactivada.",
+    "aditivos": [
+      {
+        "codigo": "E-471",
+        "nombre": "Monoglicéridos y diglicéridos de ácidos grasos",
+        "funcion": "Emulgente"
+      },
+      {
+        "codigo": "E-296",
+        "nombre": "Ácido málico",
+        "funcion": "Corrector de acidez"
+      },
+      {
+        "codigo": "E-202",
+        "nombre": "Sorbato potásico",
+        "funcion": "Conservador"
+      },
+      {
+        "codigo": "E-282",
+        "nombre": "Propionato cálcico",
+        "funcion": "Conservador"
+      },
+      {
+        "codigo": "E-500ii",
+        "nombre": "Carbonato ácido de sodio",
+        "funcion": "Gasificante"
+      }
+    ],
+    "contiene_gluten": true,
+    "contiene_lactosa": false,
+    "alergenos": [
+      "gluten (trigo)"
+    ],
+    "trazas": [
+      "soja",
+      "mostaza"
+    ]
+  }
+},
+
+{
+  "nombre": "Relleno fajitas pollo, pimientos y cebolla ultracongelado",
+  "marca": "Hacendado",
+  "precio_eur": 1.95,
+  "formato": {
+    "tipo_envase": "paquete",
+    "cantidad_neta": 300,
+    "peso_escurrido": null,
+    "unidad_medida": "g",
+    "unidades_envase": null,
+    "tipo_unidad": null,
+    "peso_por_unidad": null
+  },
+  "nutricion_por_100": {
+    "kcal": 73,
+    "proteinas": 8.9,
+    "grasas": 0.6,
+    "grasas_saturadas": 0.2,
+    "hidratos": 7.3,
+    "azucares": 5.6,
+    "fibra": 1.4,
+    "sal": 0.83,
+    "otros": {
+      "energia_kj": 309
+    }
+  },
+  "etiquetado": {
+    "ingredientes_texto": "Mezcla fajita: Pollo (35%) (Pechuga de pollo, almidón de tapioca, sal, agua, xilosa, dextrosa, antioxidante: citrato de sodio y estabilizante: carbonato de sodio), cebolla (20%), pimiento verde asado (15%), pimiento rojo asado (15%) y pimiento amarillo (15%). Sazonador: Azúcar, sal ahumada, aroma y especias (chili en polvo, pimienta negra molida y jengibre molido).",
+    "aditivos": [
+      {
+        "codigo": "E-331",
+        "nombre": "Citrato de sodio",
+        "funcion": "Antioxidante"
+      },
+      {
+        "codigo": "E-500",
+        "nombre": "Carbonato de sodio",
+        "funcion": "Estabilizante"
+      }
+    ],
+    "contiene_gluten": false,
+    "contiene_lactosa": false,
+    "alergenos": [],
+    "trazas": []
+  }
+},
+
+{
+  "nombre": "Tomates pera",
+  "marca": null,
+  "precio_eur": 2.46,
+  "formato": {
+    "tipo_envase": "bandeja",
+    "cantidad_neta": 1170,
+    "peso_escurrido": null,
+    "unidad_medida": "g",
+    "unidades_envase": 9,
+    "tipo_unidad": "tomate",
+    "peso_por_unidad": 130
+  },
+  "nutricion_por_100": {
+    "kcal": 19,
+    "proteinas": 0.9,
+    "grasas": 0.2,
+    "grasas_saturadas": 0.0,
+    "hidratos": 2.7,
+    "azucares": 2.6,
+    "fibra": 1.2,
+    "sal": 0.01,
+    "otros": {
+      "energia_kj": 78,
+      "vitamina_c_mg": 14,
+      "potasio_mg": 237
+    }
+  },
+  "etiquetado": {
+    "ingredientes_texto": "Tomate pera.",
+    "aditivos": [],
+    "contiene_gluten": false,
+    "contiene_lactosa": false,
+    "alergenos": [],
+    "trazas": []
+  }
+},
+
+{
+  "nombre": "Champiñones laminados limpios",
+  "marca": "Hacendado",
+  "precio_eur": 2.11,
+  "formato": {
+    "tipo_envase": "bandeja",
+    "cantidad_neta": 320,
+    "peso_escurrido": null,
+    "unidad_medida": "g",
+    "unidades_envase": null,
+    "tipo_unidad": null,
+    "peso_por_unidad": null
+  },
+  "nutricion_por_100": {
+    "kcal": 20,
+    "proteinas": 2.59,
+    "grasas": 0.57,
+    "grasas_saturadas": 0.13,
+    "hidratos": 1.0,
+    "azucares": 0.8,
+    "fibra": 2.23,
+    "sal": 0.06,
+    "otros": {
+      "energia_kj": 83
+    }
+  },
+  "etiquetado": {
+    "ingredientes_texto": "Champiñón blanco cultivado (Agaricus bisporus), antioxidante (ascorbato sódico), correctores de acidez (citratos de sodio y carbonatos de potasio), sal.",
+    "aditivos": [
+      {
+        "codigo": "E-301",
+        "nombre": "Ascorbato sódico",
+        "funcion": "Antioxidante"
+      },
+      {
+        "codigo": "E-331",
+        "nombre": "Citratos de sodio",
+        "funcion": "Corrector de acidez"
+      },
+      {
+        "codigo": "E-501",
+        "nombre": "Carbonatos de potasio",
+        "funcion": "Corrector de acidez"
+      }
+    ],
+    "contiene_gluten": false,
+    "contiene_lactosa": false,
+    "alergenos": [],
+    "trazas": []
+  }
+},
+
+{
+  "nombre": "Queso rallado mozzarella pizza-Roma de vaca",
+  "marca": "Hacendado",
+  "precio_eur": 1.60,
+  "formato": {
+    "tipo_envase": "paquete",
+    "cantidad_neta": 200,
+    "peso_escurrido": null,
+    "unidad_medida": "g",
+    "unidades_envase": null,
+    "tipo_unidad": null,
+    "peso_por_unidad": null
+  },
+  "nutricion_por_100": {
+    "kcal": 283,
+    "proteinas": 21.0,
+    "grasas": 21.0,
+    "grasas_saturadas": 13.0,
+    "hidratos": 2.5,
+    "azucares": 0.8,
+    "fibra": 0,
+    "sal": 1.0,
+    "otros": {
+      "energia_kj": 1176
+    }
+  },
+  "etiquetado": {
+    "ingredientes_texto": "Leche pasteurizada de vaca, coagulante microbiano, fermentos lácticos, sal. Antiaglomerante (almidón).",
+    "aditivos": [],
+    "contiene_gluten": false,
+    "contiene_lactosa": true,
+    "alergenos": [
+      "leche"
+    ],
+    "trazas": []
+  }
+},
+
+{
+  "nombre": "Pechuga de pavo 92% lonchas",
+  "marca": "Hacendado",
+  "precio_eur": 2.85,
+  "formato": {
+    "tipo_envase": "paquete",
+    "cantidad_neta": 200,
+    "peso_escurrido": null,
+    "unidad_medida": "g",
+    "unidades_envase": 8,
+    "tipo_unidad": "loncha",
+    "peso_por_unidad": 25
+  },
+  "nutricion_por_100": {
+    "kcal": 89,
+    "proteinas": 19.5,
+    "grasas": 1.3,
+    "grasas_saturadas": 0.5,
+    "hidratos": 1.0,
+    "azucares": 1.0,
+    "fibra": 0,
+    "sal": 1.9,
+    "otros": {
+      "energia_kj": 378
+    }
+  },
+  "etiquetado": {
+    "ingredientes_texto": "Pechuga de pavo (92%), agua, cloruro sódico, jarabe de glucosa, estabilizantes (E-451i, E-407), aroma, cloruro potásico, antioxidante (ascorbato sódico), conservador (nitrito sódico).",
+    "aditivos": [
+      {
+        "codigo": "E-451i",
+        "nombre": "Trifosfato pentasódico",
+        "funcion": "Estabilizante"
+      },
+      {
+        "codigo": "E-407",
+        "nombre": "Carragenanos",
+        "funcion": "Estabilizante"
+      },
+      {
+        "codigo": "E-301",
+        "nombre": "Ascorbato sódico",
+        "funcion": "Antioxidante"
+      },
+      {
+        "codigo": "E-250",
+        "nombre": "Nitrito sódico",
+        "funcion": "Conservador"
+      }
+    ],
+    "contiene_gluten": false,
+    "contiene_lactosa": false,
+    "alergenos": [],
+    "trazas": []
+  }
+},
+
+{
+  "nombre": "Arroz basmati",
+  "marca": "Brillante Sabroz",
+  "precio_eur": 1.10,
+  "formato": {
+    "tipo_envase": "pack",
+    "cantidad_neta": 250,
+    "peso_escurrido": null,
+    "unidad_medida": "g",
+    "unidades_envase": 2,
+    "tipo_unidad": "vasito",
+    "peso_por_unidad": 125
+  },
+  "nutricion_por_100": {
+    "kcal": 158,
+    "proteinas": 3.3,
+    "grasas": 2.1,
+    "grasas_saturadas": 0.3,
+    "hidratos": 31.0,
+    "azucares": 0.0,
+    "fibra": 1.0,
+    "sal": 0.20,
+    "otros": {
+      "energia_kj": 667
+    }
+  },
+  "etiquetado": {
+    "ingredientes_texto": "Arroz basmati cocido 98% (agua, arroz basmati), aceite refinado de girasol alto oleico, sal, emulgente: lecitina de girasol.",
+    "aditivos": [
+      {
+        "codigo": "E-322",
+        "nombre": "Lecitina de girasol",
+        "funcion": "Emulgente"
+      }
+    ],
+    "contiene_gluten": false,
+    "contiene_lactosa": false,
+    "alergenos": [],
+    "trazas": []
+  }
+},
+
+{
+  "nombre": "Salsa curry Tikka Masala picante",
+  "marca": "Hacendado",
+  "precio_eur": 2.00,
+  "formato": {
+    "tipo_envase": "paquete",
+    "cantidad_neta": 180,
+    "peso_escurrido": null,
+    "unidad_medida": "g",
+    "unidades_envase": null,
+    "tipo_unidad": null,
+    "peso_por_unidad": null
+  },
+  "nutricion_por_100": {
+    "kcal": 173,
+    "proteinas": 2.1,
+    "grasas": 14.8,
+    "grasas_saturadas": 10.0,
+    "hidratos": 6.8,
+    "azucares": 5.2,
+    "fibra": 2.1,
+    "sal": 0.49,
+    "otros": {
+      "energia_kj": 716
+    }
+  },
+  "etiquetado": {
+    "ingredientes_texto": "Elaborado con 50% de leche de coco y 26% de tomate, junto con aceite de salvado de arroz (4,8%), azúcar (3,5%), ajo (2,8%), jengibre (2,8%), cebolla (2,8%), una mezcla de especias al 2% (semillas de cilantro, chile en polvo, comino, clavo, cúrcuma, mostaza, canela, cardamomo y nuez moscada), agua (2%), almidón de tapioca (1,35%), sal (1,3%), anacardos (0,3%), vinagre destilado (0,2%), pimentón con colorante E-160c (0,1%) y chalota (0,05%).",
+    "aditivos": [
+      {
+        "codigo": "E-160c",
+        "nombre": "Extracto de pimentón",
+        "funcion": "Colorante"
+      }
+    ],
+    "contiene_gluten": true,
+    "contiene_lactosa": true,
+    "alergenos": [
+      "mostaza",
+      "frutos de cáscara (anacardos)"
+    ],
+    "trazas": [
+      "leche",
+      "cacahuetes",
+      "gluten (trigo)",
+      "soja",
+      "sésamo",
+      "crustáceos",
+      "huevo",
+      "pescado"
+    ]
+  }
+},
+
+{
+  "nombre": "Pollo asado troceado",
+  "marca": "Hacendado",
+  "precio_eur": 8.00,
+  "formato": {
+    "tipo_envase": "bolsa",
+    "cantidad_neta": 1240,
+    "peso_escurrido": null,
+    "unidad_medida": "g",
+    "unidades_envase": 4,
+    "tipo_unidad": "pieza",
+    "peso_por_unidad": 310
+  },
+  "nutricion_por_100": {
+    "kcal": 189,
+    "proteinas": 19.0,
+    "grasas": 12.0,
+    "grasas_saturadas": 2.3,
+    "hidratos": 0.7,
+    "azucares": 0.6,
+    "fibra": 1.0,
+    "sal": 0.8,
+    "otros": {
+      "energia_kj": 787
+    }
+  },
+  "etiquetado": {
+    "ingredientes_texto": "Pollo (93%), agua, aceite refinado de girasol, salmuera (dextrosa, almidón, sal, especias y extracto de levadura), sal, vino, aceite de oliva, especias, corrector de acidez (ácido cítrico) y aroma natural.",
+    "aditivos": [
+      {
+        "codigo": "E-330",
+        "nombre": "Ácido cítrico",
+        "funcion": "Corrector de acidez"
+      }
+    ],
+    "contiene_gluten": false,
+    "contiene_lactosa": false,
+    "alergenos": [],
+    "trazas": []
+  }
+},
+
+{
+  "nombre": "Tortilla fresca de patata",
+  "marca": "Hacendado",
+  "precio_eur": 2.75,
+  "formato": {
+    "tipo_envase": "bandeja",
+    "cantidad_neta": 600,
+    "peso_escurrido": null,
+    "unidad_medida": "g",
+    "unidades_envase": 1,
+    "tipo_unidad": "tortilla",
+    "peso_por_unidad": 600
+  },
+  "nutricion_por_100": {
+    "kcal": 157,
+    "proteinas": 5.7,
+    "grasas": 9.8,
+    "grasas_saturadas": 1.7,
+    "hidratos": 11.0,
+    "azucares": 1.0,
+    "fibra": 0,
+    "sal": 1.4,
+    "otros": {
+      "energia_kj": 656
+    }
+  },
+  "etiquetado": {
+    "ingredientes_texto": "Patata (66%), huevo pasteurizado (30%) (huevo, sal, conservador: E-211 y acidulante: ácido cítrico), aceite refinado de girasol y aceite de oliva virgen.",
+    "aditivos": [
+      {
+        "codigo": "E-211",
+        "nombre": "Benzoato sódico",
+        "funcion": "Conservador"
+      },
+      {
+        "codigo": "E-330",
+        "nombre": "Ácido cítrico",
+        "funcion": "Acidulante"
+      }
+    ],
+    "contiene_gluten": false,
+    "contiene_lactosa": false,
+    "alergenos": [
+      "huevo"
+    ],
+    "trazas": []
+  }
+}
+
+
+
+
+
+
+
+
+
+]
